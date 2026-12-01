@@ -1,4 +1,4 @@
-baseURL = 'https://yuuxzy.io/'
+baseURL = 'https://yuunyx.com/'
 languageCode = 'ja-jp'
 title = "yuu stdio"
 theme = 'github-style'
@@ -7,7 +7,7 @@ copyright = "© 2020 yuu. Theme by <a href=\"https://github.com/MeiK2333/github-
 [params]
 author = "yuu"
 avatar = "/images/avatar.png"
-url = "https://yuu.github.io/"
+url = "https://yuunyx.com"
 description = "yuu stdio"
 headerIcon = "/images/avatar.png"
 github = "yuu"
