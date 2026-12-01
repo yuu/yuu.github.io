@@ -1,5 +1,5 @@
 baseURL = 'https://yuunyx.com/'
-languageCode = 'ja-jp'
+locale = 'ja-jp'
 title = "yuu stdio"
 theme = 'github-style'
 copyright = "© 2020 yuu. Theme by <a href=\"https://github.com/MeiK2333/github-style\"><span>github-style</span></a>"
